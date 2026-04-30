@@ -3,7 +3,7 @@ export const personalInfo = {
   title: "MERN Stack Developer",
   experience: "2+ years",
   location: "Pakistan",
-  phone: "+92-333-9296314",
+  phone: "+92 342 4231806",
   email: "engrharisshah1122@gmail.com",
   github: "https://github.com/HarisShah1122",
   linkedin: "https://www.linkedin.com/in/haris-shah-582794280",

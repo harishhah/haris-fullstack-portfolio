@@ -133,13 +133,11 @@ const Hero = () => {
             <div className="relative">
               <div className="absolute inset-0 gradient-bg rounded-full blur-xl opacity-50 animate-pulse"></div>
               <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white dark:border-gray-800 shadow-2xl">
-                <div className="w-full h-full bg-gradient-to-br from-purple-400 via-pink-400 to-blue-400 flex items-center justify-center">
-                  <div className="text-white text-center p-8">
-                    <div className="text-6xl md:text-8xl font-bold mb-4">HS</div>
-                    <div className="text-lg md:text-xl font-medium">Professional Photo</div>
-                    <div className="text-sm mt-2 opacity-75">Add your photo here</div>
-                  </div>
-                </div>
+                <img
+                  src="/haris.png"
+                  alt="Syed Muhammad Haris Shah"
+                  className="w-full h-full object-cover"
+                />
               </div>
               
               {/* Floating Elements */}

@@ -5,6 +5,13 @@ import { projects } from '../data/portfolioData';
 
 const Projects = () => {
   const [filter, setFilter] = useState<'all' | 'featured'>('all');
+  const [showMessage, setShowMessage] = useState(false);
+
+  const handleLiveDemoClick = (e: React.MouseEvent) => {
+    e.preventDefault();
+    setShowMessage(true);
+    setTimeout(() => setShowMessage(false), 3000);
+  };
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -86,15 +93,13 @@ const Projects = () => {
 
         {/* Action Buttons */}
         <div className="flex gap-3">
-          <a
-            href={project.liveUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+          <button
+            onClick={handleLiveDemoClick}
             className="flex-1 flex items-center justify-center gap-2 px-4 py-2 gradient-bg text-white rounded-lg font-medium hover:shadow-lg transition-all duration-300"
           >
             <FaExternalLinkAlt className="w-4 h-4" />
             Live Demo
-          </a>
+          </button>
           <a
             href={project.githubUrl}
             target="_blank"
@@ -196,6 +201,39 @@ const Projects = () => {
             </div>
           </motion.div>
         </motion.div>
+
+        {/* Message Popup */}
+        {showMessage && (
+          <motion.div
+            initial={{ opacity: 0, scale: 0.8, y: 20 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.8, y: 20 }}
+            className="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white dark:bg-gray-800 rounded-lg shadow-2xl p-6 z-50 max-w-sm mx-4"
+          >
+            <div className="text-center">
+              <div className="w-12 h-12 gradient-bg rounded-full flex items-center justify-center mx-auto mb-4">
+                <FaExternalLinkAlt className="w-6 h-6 text-white" />
+              </div>
+              <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
+                Private Project
+              </h3>
+              <p className="text-gray-600 dark:text-gray-300 text-sm">
+                This project is not available for public viewing due to confidentiality reasons. Please contact me directly for more information.
+              </p>
+            </div>
+          </motion.div>
+        )}
+
+        {/* Overlay */}
+        {showMessage && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 bg-black/50 z-40"
+            onClick={() => setShowMessage(false)}
+          />
+        )}
       </div>
     </section>
   );
