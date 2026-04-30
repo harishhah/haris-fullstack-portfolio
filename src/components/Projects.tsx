@@ -201,9 +201,18 @@ const Projects = () => {
             </div>
           </motion.div>
         </motion.div>
+      </div>
 
-        {/* Message Popup */}
-        {showMessage && (
+      {/* Message Popup */}
+      {showMessage && (
+        <>
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 bg-black/50 z-40"
+            onClick={() => setShowMessage(false)}
+          />
           <motion.div
             initial={{ opacity: 0, scale: 0.8, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -220,21 +229,16 @@ const Projects = () => {
               <p className="text-gray-600 dark:text-gray-300 text-sm">
                 This project is not available for public viewing due to confidentiality reasons. Please contact me directly for more information.
               </p>
+              <button
+                onClick={() => setShowMessage(false)}
+                className="mt-4 px-4 py-2 gradient-bg text-white rounded-lg text-sm font-medium hover:shadow-lg transition-all duration-300"
+              >
+                Got it
+              </button>
             </div>
           </motion.div>
-        )}
-
-        {/* Overlay */}
-        {showMessage && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 bg-black/50 z-40"
-            onClick={() => setShowMessage(false)}
-          />
-        )}
-      </div>
+        </>
+      )}
     </section>
   );
 };
