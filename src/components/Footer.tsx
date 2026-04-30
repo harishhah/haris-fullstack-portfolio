@@ -144,21 +144,12 @@ const Footer = () => {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              className="flex items-center space-x-2 text-gray-400 text-sm"
+              className="flex items-center justify-center space-x-2 text-gray-400 text-sm"
             >
               <span>© {currentYear} {personalInfo.name}. All rights reserved.</span>
               <span className="text-red-500 animate-pulse">
                 <FaHeart className="w-4 h-4" />
               </span>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true }}
-              className="text-gray-400 text-sm"
-            >
-              Built with React.js & Tailwind CSS
             </motion.div>
           </div>
         </div>
