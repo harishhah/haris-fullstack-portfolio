@@ -60,9 +60,9 @@ export const projects = [
   {
     id: 1,
     name: "ISP Management System",
-    description: "Complete ISP management solution with billing, customer management, and network monitoring dashboard",
-    techStack: ["React.js", "Node.js", "MongoDB", "Express.js"],
-    liveUrl: "https://isp-demo.example.com",
+    description: "Comprehensive ISP management platform with billing, customer management, and network monitoring",
+    techStack: ["React.js", "Node.js", "Express.js", "MongoDB", "Socket.io"],
+    liveUrl: "http://pacetelecomktg.cloud/",
     githubUrl: "https://github.com/HarisShah1122/isp-management",
     featured: true
   },
@@ -71,7 +71,7 @@ export const projects = [
     name: "Pharmacy Inventory System",
     description: "Real-time inventory management system for pharmacies with automated stock alerts and reporting",
     techStack: ["React.js", "Express.js", "PostgreSQL", "Tailwind CSS"],
-    liveUrl: "https://pharmacy-demo.example.com",
+    liveUrl: "https://uat-pharmacyapp.medblocx.com/",
     githubUrl: "https://github.com/HarisShah1122/pharmacy-inventory",
     featured: true
   },
@@ -80,7 +80,7 @@ export const projects = [
     name: "Hospitality Web Application",
     description: "Modern booking platform for hotels and restaurants with real-time availability and payment integration",
     techStack: ["Next.js", "Node.js", "MongoDB", "Stripe API"],
-    liveUrl: "https://hospitality-demo.example.com",
+    liveUrl: "https://apaleo.com/",
     githubUrl: "https://github.com/HarisShah1122/hospitality-app",
     featured: false
   },
@@ -89,7 +89,7 @@ export const projects = [
     name: "Kiosk Desktop App",
     description: "Cross-platform kiosk application for self-service ordering and payment processing",
     techStack: ["Electron.js", "React.js", "Node.js", "SQLite"],
-    liveUrl: "https://kiosk-demo.example.com",
+    liveUrl: "https://kiosk.com/",
     githubUrl: "https://github.com/HarisShah1122/kiosk-app",
     featured: false
   },
@@ -98,7 +98,7 @@ export const projects = [
     name: "E-commerce Platform",
     description: "Full-featured e-commerce solution with cart, wishlist, and admin dashboard",
     techStack: ["React.js", "Express.js", "MongoDB", "JWT"],
-    liveUrl: "https://ecommerce-demo.example.com",
+    liveUrl: "https://www.halalworlddepot.com/?srsltid=AfmBOoryfWLhCg0LETWWygX3-Pt0G4-1FKDxSytLQ85sb08wZ33IuJZ7",
     githubUrl: "https://github.com/HarisShah1122/ecommerce-platform",
     featured: false
   },
