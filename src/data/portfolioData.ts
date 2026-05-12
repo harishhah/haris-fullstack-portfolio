@@ -104,11 +104,11 @@ export const projects = [
   },
   {
     id: 6,
-    name: "Task Management System",
-    description: "Collaborative task management tool with real-time updates and team collaboration features",
-    techStack: ["React.js", "Socket.io", "Express.js", "MongoDB"],
-    liveUrl: "https://tasks-demo.example.com",
-    githubUrl: "https://github.com/HarisShah1122/task-management",
+    name: "Hydro Seal Insulation Works",
+    description: "A comprehensive, modern website project for Hydro Seal Insulation Works, featuring a Next.js application and static documentation. This project highlights our insulation services, waterproofing solutions, completed projects, and company profile.",
+    techStack: ["Next.js", "React.js", "Tailwind CSS", "Node.js"],
+    liveUrl: "https://hydrosealinsulation.ae/",
+    githubUrl: "https://github.com/HarisShah1122/hydroseal-insulation",
     featured: false
   }
 ];
