@@ -1,7 +1,7 @@
 export const personalInfo = {
   name: "Syed Muhammad Haris Shah",
   title: "MERN Stack Developer",
-  experience: "2+ years",
+  experience: "3+ years",
   location: "Pakistan",
   phone: "+92 342 4231806",
   email: "engrharisshah1122@gmail.com",
@@ -17,7 +17,7 @@ export const personalInfo = {
 };
 
 export const aboutContent = {
-  summary: "Passionate MERN Stack Developer with 2+ years of experience building scalable web applications. Specialized in React.js, Node.js, and MongoDB with a strong focus on creating exceptional user experiences and robust backend systems.",
+  summary: "Passionate MERN Stack Developer with 3+ years of experience building scalable web applications. Specialized in React.js, Node.js, and MongoDB with a strong focus on creating exceptional user experiences and robust backend systems.",
   achievements: [
     "Developed 15+ production-ready applications",
     "Served 500+ happy users worldwide",
