@@ -1,4 +1,8 @@
 {
   "version": 2,
-  "name": "haris"
+  "name": "haris",
+  "framework": "create-react-app",
+  "buildCommand": "npm run build",
+  "outputDirectory": "build",
+  "installCommand": "npm install"
 }
