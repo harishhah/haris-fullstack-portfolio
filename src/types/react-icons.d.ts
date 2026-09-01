@@ -27,4 +27,6 @@ declare module 'react-icons/fa' {
   export const FaDesktop: IconType;
   export const FaAngleDown: IconType;
   export const FaAngleUp: IconType;
+  export const FaPhone: IconType;
+  export const FaDownload: IconType;
 }

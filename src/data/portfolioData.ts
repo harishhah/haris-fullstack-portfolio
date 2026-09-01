@@ -6,6 +6,7 @@ export const personalInfo = {
   tertiary: "AI-Integrated Systems",
   experience: "3+ years",
   location: "Pakistan",
+  phone: "+92 318 9049099",
   email: "engrharisshah1122@gmail.com",
   github: "https://github.com/HarisShah1122",
   linkedin: "https://www.linkedin.com/in/haris-shah-582794280",
@@ -292,5 +293,10 @@ export const socialLinks = [
     name: "Email",
     url: "mailto:engrharisshah1122@gmail.com",
     icon: "FaEnvelope"
+  },
+  {
+    name: "Call",
+    url: "tel:+923189049099",
+    icon: "FaPhone"
   }
 ];

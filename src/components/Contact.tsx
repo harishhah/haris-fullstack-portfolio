@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaEnvelope, FaPhone } from 'react-icons/fa';
 import { personalInfo, socialLinks } from '../data/portfolioData';
 import AnimatedHeading from './AnimatedHeading';
 
@@ -9,6 +9,7 @@ const Contact = () => {
     FaGithub,
     FaLinkedin,
     FaEnvelope,
+    FaPhone,
   };
 
   return (
@@ -34,6 +35,14 @@ const Contact = () => {
             >
               <FaEnvelope className="w-4 h-4" />
               Send Me an Email
+            </a>
+
+            <a
+              href={`tel:${personalInfo.phone.replace(/[^0-9+]/g, '')}`}
+              className="btn-primary w-full justify-center text-base py-4 bg-emerald-600 hover:bg-emerald-700"
+            >
+              <FaPhone className="w-4 h-4" />
+              Call Me at {personalInfo.phone}
             </a>
 
             <div className="grid grid-cols-2 gap-3">

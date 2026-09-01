@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaEnvelope, FaPhone } from 'react-icons/fa';
 import { personalInfo } from '../data/portfolioData';
 
 const Hero = () => {
@@ -59,7 +59,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.7 }}
-            className="flex flex-col sm:flex-row gap-4 mb-8"
+            className="flex flex-col sm:flex-row gap-4 mb-10"
           >
             <button onClick={() => handleScroll('#contact')} className="btn-primary">
               Let's Work Together
@@ -100,6 +100,37 @@ const Hero = () => {
             >
               <FaEnvelope className="w-5 h-5" />
             </a>
+            <a
+              href={`tel:${personalInfo.phone.replace(/[^0-9+]/g, '')}`}
+              className="text-gray-400 hover:text-gray-900 transition-colors duration-200"
+              aria-label="Call"
+            >
+              <FaPhone className="w-5 h-5" />
+            </a>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.9 }}
+            className="mt-12 pt-8 border-t border-gray-200/70 grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-2xl"
+          >
+            <div>
+              <p className="text-2xl md:text-3xl font-bold text-gray-900">3+</p>
+              <p className="text-xs text-gray-500 mt-1 uppercase tracking-wider">Years Experience</p>
+            </div>
+            <div>
+              <p className="text-2xl md:text-3xl font-bold text-gray-900">10+</p>
+              <p className="text-xs text-gray-500 mt-1 uppercase tracking-wider">Projects Shipped</p>
+            </div>
+            <div>
+              <p className="text-2xl md:text-3xl font-bold text-gray-900">5+</p>
+              <p className="text-xs text-gray-500 mt-1 uppercase tracking-wider">Industries Served</p>
+            </div>
+            <div>
+              <p className="text-2xl md:text-3xl font-bold text-gray-900">100%</p>
+              <p className="text-xs text-gray-500 mt-1 uppercase tracking-wider">On-Time Delivery</p>
+            </div>
           </motion.div>
         </div>
       </div>

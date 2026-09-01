@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { personalInfo } from '../data/portfolioData';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -73,6 +74,10 @@ const About = () => {
                     <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
                     <p className="text-lg font-semibold text-gray-900">Remote Worldwide</p>
                   </div>
+                </div>
+                <div className="card-base p-4">
+                  <span className="text-xs font-medium text-gray-400 uppercase tracking-wider">Contact</span>
+                  <p className="text-base font-semibold text-gray-900 mt-1">{personalInfo.phone}</p>
                 </div>
               </div>
             </motion.div>

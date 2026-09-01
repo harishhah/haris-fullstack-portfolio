@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaGithub, FaLinkedin, FaEnvelope, FaArrowUp } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaEnvelope, FaPhone, FaArrowUp } from 'react-icons/fa';
 import { personalInfo, socialLinks } from '../data/portfolioData';
 
 const Footer = () => {
@@ -22,6 +22,15 @@ const Footer = () => {
               Full Stack Developer building production-grade software systems.
               Available for remote work worldwide.
             </p>
+            <div className="flex items-center gap-2 mt-3 text-sm text-gray-500">
+              <FaPhone className="w-3.5 h-3.5" />
+              <a
+                href={`tel:${personalInfo.phone.replace(/[^0-9+]/g, '')}`}
+                className="hover:text-gray-900 transition-colors"
+              >
+                {personalInfo.phone}
+              </a>
+            </div>
           </div>
 
           <div className="flex flex-col sm:flex-row gap-8">
@@ -54,7 +63,8 @@ const Footer = () => {
               <div className="flex gap-3">
                 {socialLinks.map((link) => {
                   const IconComponent = link.icon === 'FaGithub' ? FaGithub :
-                                       link.icon === 'FaLinkedin' ? FaLinkedin : FaEnvelope;
+                                       link.icon === 'FaLinkedin' ? FaLinkedin :
+                                       link.icon === 'FaPhone' ? FaPhone : FaEnvelope;
                   return (
                     <a
                       key={link.name}
