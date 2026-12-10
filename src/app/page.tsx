@@ -49,7 +49,8 @@ const jsonLd = {
     "AWS",
     "AI Integration",
     "n8n Automation",
-    "CMS Support",
+    "Cargo Management Systems",
+    "Logistics Operations",
   ],
 };
 

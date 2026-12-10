@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: `${site.name} — ${site.title}`,
     short_name: site.shortName,
     description:
-      "Full Stack Developer & Backend Engineer based in Dammam, Saudi Arabia. SaaS platforms, APIs, microservices, and AI-integrated applications.",
+      "Full Stack Developer & Backend Engineer based in Dammam, Saudi Arabia. Building scalable SaaS platforms, backend systems, APIs, and enterprise applications.",
     start_url: "/",
     display: "standalone",
     background_color: "#080a0f",

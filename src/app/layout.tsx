@@ -20,7 +20,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 const title = `${site.name} — Full Stack Developer & Backend Engineer in Dammam, Saudi Arabia`;
 const description =
-  "Portfolio of Muhammad Haris Shah, full stack developer and backend engineer based in Dammam, Saudi Arabia. 3+ years building SaaS platforms, backend systems, APIs, microservices, and AI-integrated applications for healthcare, hospitality, HR, and enterprise clients. Open to full stack and backend opportunities.";
+  "Full Stack Developer with 3+ years of experience building production-ready SaaS platforms, backend systems, APIs, and enterprise applications. Experienced with Cargo Management Systems and logistics operations in Saudi Arabia. Open to Full Stack and Backend Developer opportunities.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -34,13 +34,16 @@ export const metadata: Metadata = {
     "Full Stack Developer Dammam",
     "Backend Engineer Saudi Arabia",
     "Full Stack Developer Saudi Arabia",
+    "Software Engineer Saudi Arabia",
     "React Developer Dammam",
     "Node.js Developer Saudi Arabia",
     "Next.js Developer Dammam",
     "MERN Stack Developer Saudi Arabia",
-    "API Developer Riyadh",
-    "Freelance Full Stack Developer KSA",
-    "CMS Support Dammam",
+    "API Developer",
+    "Cargo Management Systems",
+    "Enterprise Software",
+    "REST APIs",
+    "Microservices",
     "Square Root Logistics",
   ],
   authors: [{ name: site.name, url: site.url }],
